@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(find . -type d -not -path */.* -not -path */.git/* -not -path */venv/* -not -path */__pycache__/*)",
+      "WebSearch",
+      "Bash(pip install:*)"
     ]
-  }
+  },
+  "spinnerTipsEnabled": true
 }

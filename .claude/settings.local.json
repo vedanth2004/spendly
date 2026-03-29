@@ -4,7 +4,8 @@
       "Bash(python:*)",
       "Bash(find . -type d -not -path */.* -not -path */.git/* -not -path */venv/* -not -path */__pycache__/*)",
       "WebSearch",
-      "Bash(pip install:*)"
+      "Bash(pip install:*)",
+      "Bash(git add:*)"
     ]
   },
   "spinnerTipsEnabled": true
